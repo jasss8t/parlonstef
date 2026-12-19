@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parlons TEF support</title>
+<meta name="claude:search" content="The help and support page for the Parlons TEF iPhone app. It answers common questions about sound, reminders, signing in, moving progress to a new phone, resetting and NCLC estimates, with a contact email. A blue header with the app icon over expandable questions.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#0b1a3a,#eef2fa);--muted:light-dark(#4a5873,#a9b4c8);--soft:light-dark(#eaf0fb,#1d2330);--line:light-dark(#d3ddef,#2c3445);--acc:light-dark(#0050a4,#7aa7f0);--red:#e63a2e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(160deg,#1a5fc4,#0b2a6b);color:#fff;padding:40px 20px 44px}
+.in{max-width:760px;margin:0 auto}
+header .in{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+header img{width:108px;height:108px;border-radius:24px;box-shadow:0 10px 30px #0006;flex:none}
+header .t{flex:1 1 280px}
+.flag{display:flex;height:4px;width:96px;margin:0 0 14px}.flag i{flex:1}.flag i:nth-child(1){background:#4d8cf0}.flag i:nth-child(2){background:#fff}.flag i:nth-child(3){background:var(--red)}
+h1{font:900 clamp(34px,6vw,50px)/1.05 Fraunces,Georgia,serif;margin:0 0 12px}
+header p{margin:0;font-size:18px;color:#dfe8fa;max-width:34em}
+main{padding:12px 20px 56px}
+h2{font:700 25px/1.2 Fraunces,Georgia,serif;margin:40px 0 10px}
+h3{font-size:18px;margin:24px 0 4px}
+a{color:var(--acc)}
+ul{padding-inline-start:1.2em}li{margin:4px 0}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:28px 0 8px;padding:0;list-style:none}
+.sum li{background:var(--soft);border-radius:14px;padding:14px 16px;margin:0}
+.sum b{display:block;font-size:18px}.sum span{color:var(--muted);font-size:15px}
+.note{color:var(--muted);font-size:15px}
+details{border-top:1px solid var(--line);padding:14px 0}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:600;cursor:pointer;min-height:28px;font-size:18px}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+details p,details ol,details ul{margin:10px 0 0}
+footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="in">
+<img src="data:image/webp;base64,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" alt="Parlons TEF app icon">
+<div class="t"><div class="flag"><i></i><i></i><i></i></div>
+<h1>Help &amp; support</h1>
+<p>Answers to common questions about Parlons TEF. Still stuck? Write to us.</p></div>
+</div></header>
+<main><div class="in">
+<h2>Contact us</h2>
+<p>Email <a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a>. Tell us your iPhone model and iOS version, plus what happened, and we'll get back to you.</p>
+
+<h2>Common questions</h2>
+<details open><summary>I can't hear any French</summary>
+<ol>
+<li>Check that your iPhone isn't on silent (the switch or Action button on the side) and that the volume is up.</li>
+<li>Make sure a French voice is installed: iOS Settings → Accessibility → Spoken Content → Voices → French. Choose a <b>French (Canada)</b> voice, and download the “Enhanced” version for the most natural sound.</li>
+<li>Close the app completely and open it again.</li>
+</ol></details>
+<details><summary>The daily reminder doesn't arrive</summary>
+<p>Turn the reminder on in the app's Settings, and allow notifications when iOS asks. If you said no before, go to iOS Settings → Notifications → Parlons TEF and turn on Allow Notifications. The reminder skips any day where you've already met your goal, and Focus modes can hold it back.</p></details>
+<details><summary>How do I move my progress to a new phone?</summary>
+<p><b>Easiest:</b> on your old phone, go to <b>Me → Account</b> and sign in with Apple or Google. On the new phone, sign in with the same account and your progress comes with you.</p>
+<p><b>Without an account:</b></p>
+<ol>
+<li>On your old phone, open Settings in the app and tap <b>Copy backup code</b>.</li>
+<li>Keep the code somewhere safe, such as Notes or an email to yourself.</li>
+<li>On your new phone, install Parlons TEF, open Settings, tap <b>Restore</b> and paste the code.</li>
+</ol>
+<p>If you're not signed in, your progress is stored only on your phone, so deleting the app without a backup code loses it.</p></details>
+<details><summary>Do I have to sign in?</summary>
+<p>No. Signing in is optional and only adds a cloud save. Everything else works without an account.</p></details>
+<details><summary>My progress didn't appear on my other phone</summary>
+<p>Check both phones are signed in with the same account: Apple and Google count as different accounts. Then open <b>Me → Account</b> on each and tap <b>Sync now</b>. Progress saves a few seconds after each change, as long as you're online.</p></details>
+<details><summary>How do I delete my account?</summary>
+<p>Go to <b>Me → Account → Delete account</b>. Your account and cloud copy are deleted straight away. Progress on that phone stays until you reset it or delete the app.</p></details>
+<details><summary>How do I start again from zero?</summary>
+<p>Open Settings and tap <b>Reset progress</b>. This clears the words you've learned, your scores and your mock exams. Your profile and settings stay. If you're signed in on another phone too, reset there as well, or its progress will sync back.</p></details>
+<details><summary>Is the NCLC level official?</summary>
+<p>No. It's an estimate based on your practice scores, to show roughly where you stand. Only the real TEF Canada exam gives an official result.</p></details>
+<details><summary>Is this the official TEF app?</summary>
+<p>No. Parlons TEF is an independent study app. It is not affiliated with CCI Paris Île-de-France or Le français des affaires, who create and run the TEF exams. To book the exam, visit an approved TEF Canada test centre.</p></details>
+<details><summary>Do I need internet?</summary>
+<p>No. Lessons, practice and mock exams work offline. You need internet only to sign in, for cloud save, and to open the official sample papers.</p></details>
+<details><summary>What's free and what's in Pro?</summary>
+<p>Free: all 1,000+ words, flashcards, quizzes, verbs, sentences, reviews and all 10 TEF practice sets. Free also includes 3 AI marks. Parlons Pro is a one-time purchase that unlocks the three full timed mock exams and 50 AI marks for writing and speaking, plus any mock exams we add later.</p></details>
+<details><summary>How do I restore my Pro purchase?</summary>
+<p>Open <b>Me → Parlons Pro</b> and tap <b>Restore purchases</b>, using the same Apple ID you bought it with. If you're signed in to a Parlons account, Pro also follows that account to your new phone.</p></details>
+<!-- FRIEND STREAKS (version 1.1):
+<details><summary>How do friend streaks work?</summary>
+<p>Sign in, then go to <b>Me → Friends</b>. Share your 6-letter friend code, or type a friend's code and tap <b>Add friend</b>. You'll see each other's first name, avatar, streak and words learned today. To remove someone, press and hold their name.</p></details>
+-->
+<details><summary>How does AI marking work?</summary>
+<p>Under any writing or speaking task, sign in and tap <b>Mark my answer</b>. In about 20 seconds you get an estimated NCLC level, comments, your mistakes corrected and a stronger version of your text. For speaking, tap the answer box, then the 🎤 on your keyboard, and say your answer in French. Every account gets 3 free marks; Parlons Pro includes 50.</p></details>
+<details><summary>Is the AI's level accurate?</summary>
+<p>It follows the TEF Canada criteria and is a good guide for practice, but it's an estimate and can make mistakes. Only the real exam gives an official result.</p></details>
+<details><summary>Is Pro a subscription?</summary>
+<p>No. Parlons Pro is a one-time purchase: you pay once and keep the mock exams for good. There's nothing to cancel and no renewal.</p></details>
+<details><summary>Can I get a refund?</summary>
+<p>Apple handles payments and refunds. Request one at reportaproblem.apple.com with the Apple ID you used.</p></details>
+
+<h2>Privacy</h2>
+<p>Parlons TEF has no ads or tracking. Without an account your data stays on your phone; with one, it's saved only for your cloud save. Read the full <a href="privacy">privacy policy</a> for details.</p>
+</div></main>
+<footer><div class="in">Parlons TEF: French for Canada · Made by the Parlons TEF team · <a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a></div></footer>
+</body>
+</html>
