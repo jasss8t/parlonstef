@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parlons TEF: French for Canada</title>
-<meta name="claude:search" content="The help and support page for the Parlons TEF iPhone app. It answers common questions about sound, reminders, signing in, moving progress to a new phone, resetting and NCLC estimates, with a contact email. A blue header with the app icon over expandable questions.">
+<title>Parlons TEF: French for Canada · TEF Canada prep app</title>
+<meta name="description" content="Learn everyday French and get ready for TEF Canada. 1,000+ words with Hindi pronunciation help, practice for all four TEF sections, AI marking and full mock exams. iPhone app.">
+<meta property="og:title" content="Parlons TEF: French for Canada">
+<meta property="og:description" content="Learn French and get ready for TEF Canada, in English with Hindi pronunciation help.">
+<meta property="og:image" content="https://parlonstef.com/shot-3-tef.webp">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -34,6 +37,21 @@ summary{font-weight:600;cursor:pointer;min-height:28px;font-size:18px}
 summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
 details p,details ol,details ul{margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);font-size:14px}
+
+.store{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#fff;color:#0b2a6b;border-radius:14px;padding:12px 20px;font-weight:600;text-decoration:none;font-size:17px}
+.store small{display:block;font-weight:400;font-size:13px;color:#4a5873}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin:0;scroll-padding-inline:2px;-webkit-overflow-scrolling:touch}
+.shots img{flex:none;width:220px;height:auto;aspect-ratio:480/1043;border-radius:20px;scroll-snap-align:start;box-shadow:0 6px 20px #0b2a6b33;background:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.card{background:var(--soft);border-radius:16px;padding:18px}
+.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:16px}
+.card .e{font-size:28px;line-height:1;margin-bottom:10px}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0}
+.price>div{border:2px solid var(--line);border-radius:18px;padding:20px}
+.price>div.pro{border-color:var(--acc)}
+.price b{font:700 22px Fraunces,Georgia,serif}.price .amt{font-size:15px;color:var(--muted);margin:2px 0 10px}
+.price ul{margin:0}
+.links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:8px}
 </style>
 </head>
 <body>
@@ -41,15 +59,45 @@ footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);fon
 <img src="data:image/webp;base64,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" alt="Parlons TEF app icon">
 <div class="t"><div class="flag"><i></i><i></i><i></i></div>
 <h1>Parlons TEF</h1>
-<p>French for Canada: learn French and get ready for the TEF Canada exam, in English or Hindi.</p></div>
-</div></header>
+<p>Learn everyday French and get ready for <b>TEF Canada</b>, with explanations in English and pronunciation help in Hindi.</p>
+<span class="store" role="note"><span aria-hidden="true">📱</span><span>Coming soon to the App Store<small>Free for iPhone</small></span></span>
+</div></div></header>
 <main><div class="in">
-<h2>Links</h2>
-<p><a href="support">Help &amp; support</a></p>
-<p><a href="privacy">Privacy policy</a></p>
-<p>Email: <a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a></p>
+<h2>See the app</h2>
+<div class="shots" tabindex="0" aria-label="App screenshots, scroll sideways">
+<img src="shot-1-home.webp" alt="Home screen with daily goal and streak" width="480" height="1043" loading="lazy">
+<img src="shot-2-cards.webp" alt="Flashcards with English meaning and Hindi pronunciation" width="480" height="1043" loading="lazy">
+<img src="shot-3-tef.webp" alt="Practise all four TEF sections: reading, listening, writing and speaking" width="480" height="1043" loading="lazy">
+<img src="shot-4-reading-result.webp" alt="Reading practice result with an NCLC estimate" width="480" height="1043" loading="lazy">
+<img src="shot-5-mock.webp" alt="Full timed mock exam" width="480" height="1043" loading="lazy">
+<img src="shot-6-verbs.webp" alt="Verb drills in six tenses" width="480" height="1043" loading="lazy">
+<img src="shot-7-sentences.webp" alt="Useful sentences for real situations" width="480" height="1043" loading="lazy">
+<img src="shot-8-listening.webp" alt="Listening practice with a Canadian French voice" width="480" height="1043" loading="lazy">
 </div>
-</main>
+
+<h2>Built for future Canadians</h2>
+<p>For newcomers who need a French score for Express Entry, permanent residence or citizenship, and who want to study a few minutes a day.</p>
+<div class="grid">
+<div class="card"><div class="e" aria-hidden="true">📚</div><h3>1,000+ everyday words</h3><p>29 topics like work, housing, health and the bank. Every word has an example, an English meaning and a Hindi pronunciation guide.</p></div>
+<div class="card"><div class="e" aria-hidden="true">🎧</div><h3>Hear real French</h3><p>Every word and sentence spoken with a Canadian French voice, at the speed you choose.</p></div>
+<div class="card"><div class="e" aria-hidden="true">📝</div><h3>All four TEF sections</h3><p>Reading, listening, writing and speaking practice in 10 sets, with timers and an estimated NCLC level.</p></div>
+<div class="card"><div class="e" aria-hidden="true">✨</div><h3>AI marking</h3><p>Get your writing and speaking marked in seconds: an NCLC estimate, corrections and a stronger version of your answer.</p></div>
+<div class="card"><div class="e" aria-hidden="true">⏱️</div><h3>Full mock exams</h3><p>60 minutes of reading and 40 of listening, timed like the real thing, with each clip played only once.</p></div>
+<div class="card"><div class="e" aria-hidden="true">🔥</div><h3>A few minutes a day</h3><p>Daily goal, streaks, smart review of the words you forget, and an optional reminder.</p></div>
+</div>
+
+<h2>Free, with an optional one-time Pro</h2>
+<div class="price">
+<div><b>Free</b><div class="amt">No sign-up needed</div><ul><li>All lessons, words, verbs and sentences</li><li>All 10 TEF practice sets</li><li>3 AI marks</li></ul></div>
+<div class="pro"><b>Parlons Pro</b><div class="amt">One-time purchase, not a subscription</div><ul><li>3 full timed mock exams</li><li>50 AI marks</li><li>Any new mock exams we add</li></ul></div>
+</div>
+<p class="note">Private by design: no ads, no tracking. Sign in with Apple or Google only if you want a cloud save.</p>
+
+<h2>Help</h2>
+<div class="links"><a href="support">Help &amp; support</a><a href="privacy">Privacy policy</a><a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a></div>
+
+<p class="note" style="margin-top:36px">Parlons TEF is an independent study app. It is not affiliated with, endorsed by or connected to CCI Paris Île-de-France or Le français des affaires, who create and run the TEF exams. TEF and TEF Canada are their trademarks. NCLC levels in the app, including AI marking, are estimates for practice only, not official results.</p>
+</div></main>
 <footer><div class="in">Parlons TEF: French for Canada · Made by the Parlons TEF team · <a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a></div></footer>
 </body>
 </html>
