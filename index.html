@@ -7,7 +7,18 @@
 <meta name="description" content="Learn everyday French and get ready for TEF Canada. 1,000+ words with Hindi pronunciation help, practice for all four TEF sections, AI marking and full mock exams. iPhone app.">
 <meta property="og:title" content="Parlons TEF: French for Canada">
 <meta property="og:description" content="Learn French and get ready for TEF Canada, in English with Hindi pronunciation help.">
-<meta property="og:image" content="https://parlonstef.com/shot-3-tef.webp">
+<link rel="canonical" href="https://parlonstef.com/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0b2a6b">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://parlonstef.com/">
+<meta property="og:site_name" content="Parlons TEF">
+<meta property="og:image" content="https://parlonstef.com/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Parlons TEF app icon and two app screens: TEF practice and flashcards">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -38,10 +49,29 @@ summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offse
 details p,details ol,details ul{margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);font-size:14px}
 
-.store{display:inline-flex;align-items:center;gap:10px;margin-top:22px;background:#fff;color:#0b2a6b;border-radius:14px;padding:12px 20px;font-weight:600;text-decoration:none;font-size:17px}
-.store small{display:block;font-weight:400;font-size:13px;color:#4a5873}
-.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 18px;margin:0;scroll-padding-inline:2px;-webkit-overflow-scrolling:touch}
-.shots img{flex:none;width:220px;height:auto;aspect-ratio:480/1043;border-radius:20px;scroll-snap-align:start;box-shadow:0 6px 20px #0b2a6b33;background:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:22px}
+.store{display:inline-flex;align-items:center;gap:10px;border:1.5px dashed #ffffff8c;color:#fff;border-radius:14px;padding:10px 16px;font-weight:600;font-size:16px;cursor:default}
+.store small{display:block;font-weight:400;font-size:13px;color:#dfe8fa}
+.notify{display:inline-flex;align-items:center;min-height:48px;background:#fff;color:#0b2a6b;border-radius:999px;padding:10px 20px;font-weight:600;text-decoration:none;box-shadow:0 6px 16px #0004}
+.notify:hover{background:#eaf0fb}.notify:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 2px 6px;margin:0;scroll-padding-inline:2px;-webkit-overflow-scrolling:touch}
+.shots figure{flex:none;width:220px;margin:0;scroll-snap-align:start}
+.shots a{display:block;border-radius:20px;cursor:zoom-in}
+.shots a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:480/1043;border-radius:20px;box-shadow:0 6px 20px #0b2a6b33;background:var(--soft);transition:transform .15s}
+.shots a:hover img{transform:translateY(-3px)}
+.shots figcaption{text-align:center;font-size:15px;font-weight:600;margin:10px 4px 0;line-height:1.3}
+.hint{margin:6px 0 0;font-size:14px}
+#lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh;margin:0;overflow:hidden}
+#lb::backdrop{background:#000000f2}
+#lb figure{margin:0;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:56px 12px 20px}
+#lb img{max-width:100%;max-height:calc(100% - 44px);width:auto;height:auto;border-radius:22px;object-fit:contain;background:#1d2330}
+#lb figcaption{color:#fff;font-weight:600;font-size:17px}
+#lb button{position:absolute;border:0;background:#ffffff26;color:#fff;border-radius:50%;width:48px;height:48px;font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
+#lb button:hover{background:#ffffff40}#lb button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+#lb .x{top:12px;right:12px;font-size:20px}
+#lb .nav{top:50%;transform:translateY(-50%);font-size:34px}
+#lb .prev{left:10px}#lb .next{right:10px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
 .card{background:var(--soft);border-radius:16px;padding:18px}
 .card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:16px}
@@ -60,20 +90,22 @@ footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);fon
 <div class="t"><div class="flag"><i></i><i></i><i></i></div>
 <h1>Parlons TEF</h1>
 <p>Learn everyday French and get ready for <b>TEF Canada</b>, with explanations in English and pronunciation help in Hindi.</p>
-<span class="store" role="note"><span aria-hidden="true">📱</span><span>Coming soon to the App Store<small>Free for iPhone</small></span></span>
+<div class="cta"><span class="store"><span aria-hidden="true">📱</span><span>Coming soon to the App Store<small>Free for iPhone</small></span></span><a class="notify" href="mailto:parlonstef.help@gmail.com?subject=Tell%20me%20when%20Parlons%20TEF%20is%20out&amp;body=Please%20email%20me%20when%20the%20app%20is%20on%20the%20App%20Store.">✉️ Email me when it’s out</a></div>
 </div></div></header>
 <main><div class="in">
 <h2>See the app</h2>
-<div class="shots" tabindex="0" aria-label="App screenshots, scroll sideways">
-<img src="shot-1-home.webp" alt="Home screen with daily goal and streak" width="480" height="1043" loading="lazy">
-<img src="shot-2-cards.webp" alt="Flashcards with English meaning and Hindi pronunciation" width="480" height="1043" loading="lazy">
-<img src="shot-3-tef.webp" alt="Practise all four TEF sections: reading, listening, writing and speaking" width="480" height="1043" loading="lazy">
-<img src="shot-4-reading-result.webp" alt="Reading practice result with an NCLC estimate" width="480" height="1043" loading="lazy">
-<img src="shot-5-mock.webp" alt="Full timed mock exam" width="480" height="1043" loading="lazy">
-<img src="shot-6-verbs.webp" alt="Verb drills in six tenses" width="480" height="1043" loading="lazy">
-<img src="shot-7-sentences.webp" alt="Useful sentences for real situations" width="480" height="1043" loading="lazy">
-<img src="shot-8-listening.webp" alt="Listening practice with a Canadian French voice" width="480" height="1043" loading="lazy">
+<div class="shots" tabindex="0" aria-label="App screenshots, scroll sideways, tap one to see it bigger">
+<figure><a href="shot-1-home-large.webp" class="zoom" aria-label="Open bigger: Home screen with daily goal and streak"><img src="shot-1-home.webp" alt="Home screen with daily goal and streak" width="480" height="1043" loading="lazy"></a><figcaption>Daily goal and streak</figcaption></figure>
+<figure><a href="shot-2-cards-large.webp" class="zoom" aria-label="Open bigger: Flashcards with English meaning and Hindi pronunciation"><img src="shot-2-cards.webp" alt="Flashcards with English meaning and Hindi pronunciation" width="480" height="1043" loading="lazy"></a><figcaption>Flashcards with Hindi help</figcaption></figure>
+<figure><a href="shot-3-tef-large.webp" class="zoom" aria-label="Open bigger: Practise all four TEF sections: reading, listening, writing and speaking"><img src="shot-3-tef.webp" alt="Practise all four TEF sections: reading, listening, writing and speaking" width="480" height="1043" loading="lazy"></a><figcaption>All four TEF sections</figcaption></figure>
+<figure><a href="shot-4-reading-result-large.webp" class="zoom" aria-label="Open bigger: Reading practice result with an NCLC estimate"><img src="shot-4-reading-result.webp" alt="Reading practice result with an NCLC estimate" width="480" height="1043" loading="lazy"></a><figcaption>Scores with an NCLC estimate</figcaption></figure>
+<figure><a href="shot-5-mock-large.webp" class="zoom" aria-label="Open bigger: Full timed mock exam"><img src="shot-5-mock.webp" alt="Full timed mock exam" width="480" height="1043" loading="lazy"></a><figcaption>Full timed mock exams</figcaption></figure>
+<figure><a href="shot-6-verbs-large.webp" class="zoom" aria-label="Open bigger: Verb drills in six tenses"><img src="shot-6-verbs.webp" alt="Verb drills in six tenses" width="480" height="1043" loading="lazy"></a><figcaption>Verb drills in six tenses</figcaption></figure>
+<figure><a href="shot-7-sentences-large.webp" class="zoom" aria-label="Open bigger: Useful sentences for real situations"><img src="shot-7-sentences.webp" alt="Useful sentences for real situations" width="480" height="1043" loading="lazy"></a><figcaption>Sentences for real life</figcaption></figure>
+<figure><a href="shot-8-listening-large.webp" class="zoom" aria-label="Open bigger: Listening practice with a Canadian French voice"><img src="shot-8-listening.webp" alt="Listening practice with a Canadian French voice" width="480" height="1043" loading="lazy"></a><figcaption>Canadian French listening</figcaption></figure>
 </div>
+<p class="note hint">Scroll sideways · tap a screen to see it bigger</p>
+<dialog id="lb" aria-label="Screenshot"><figure><img alt=""><figcaption></figcaption></figure><button class="x" type="button" aria-label="Close">✕</button><button class="nav prev" type="button" aria-label="Previous screen">‹</button><button class="nav next" type="button" aria-label="Next screen">›</button></dialog>
 
 <h2>Built for future Canadians</h2>
 <p>For newcomers who need a French score for Express Entry, permanent residence or citizenship, and who want to study a few minutes a day.</p>
@@ -99,5 +131,18 @@ footer{border-top:1px solid var(--line);padding:24px 20px;color:var(--muted);fon
 <p class="note" style="margin-top:36px">Parlons TEF is an independent study app. It is not affiliated with, endorsed by or connected to CCI Paris Île-de-France or Le français des affaires, who create and run the TEF exams. TEF and TEF Canada are their trademarks. NCLC levels in the app, including AI marking, are estimates for practice only, not official results.</p>
 </div></main>
 <footer><div class="in">Parlons TEF: French for Canada · Made by the Parlons TEF team · <a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a></div></footer>
+<script>
+(()=>{const lb=document.getElementById('lb');if(!lb||!lb.showModal)return;
+const links=[...document.querySelectorAll('.shots a.zoom')],img=lb.querySelector('img'),cap=lb.querySelector('figcaption');let i=0,x0=null,last=null;
+const show=n=>{i=(n+links.length)%links.length;const a=links[i];img.src=a.href;img.alt=a.querySelector('img').alt;cap.textContent=a.parentNode.querySelector('figcaption').textContent+' ('+(i+1)+' of '+links.length+')'};
+links.forEach((a,n)=>a.addEventListener('click',e=>{e.preventDefault();last=a;show(n);lb.showModal()}));
+lb.querySelector('.x').onclick=()=>lb.close();lb.querySelector('.prev').onclick=()=>show(i-1);lb.querySelector('.next').onclick=()=>show(i+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='FIGURE')lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});
+lb.addEventListener('close',()=>{img.removeAttribute('src');last&&last.focus()});
+lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+lb.addEventListener('touchend',e=>{if(x0===null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>50)show(dx<0?i+1:i-1);x0=null});
+})();
+</script>
 </body>
 </html>
