@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Parlons TEF</title>
+<meta name="description" content="The story and mission of Parlons TEF, an independent study app for people learning French and preparing for TEF Canada, and its founder, Jaspreet Singh.">
+<meta name="claude:search" content="The About page of the Parlons TEF website: the story, the mission, the founder with a signature, and a note that the app is independent, on a glass card over a softly blurred mountain lake.">
+<link rel="canonical" href="https://parlonstef.com/about">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="About Parlons TEF">
+<meta property="og:url" content="https://parlonstef.com/about">
+<meta property="og:image" content="https://parlonstef.com/share.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Instrument+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#101623);--ink:light-dark(#0b1a3a,#eef2fa);--muted:light-dark(#4a5873,#a9b4c8);--soft:light-dark(#e4edfd,#1b2436);--line:light-dark(#c9d6ef,#2f3a52);--acc:light-dark(#0050a4,#8db6f7);
+--sky1:light-dark(#97d0f1,#0b1c40);--sky2:light-dark(#97d0f1,#0b1c40);--lake:light-dark(#0f4c88,#06142e);--view:url(lake.webp);
+--navy:#0b2a6b}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--view:url(lake-night.webp)}}
+:root[data-theme=dark]{--view:url(lake-night.webp)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans","Noto Sans Devanagari",system-ui,sans-serif;overflow-x:clip}
+img,svg{display:block;max-width:100%}
+a{color:var(--acc)}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(35px,4.6vw,54px)}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:6px}
+.band{padding:clamp(56px,7vw,96px) max(5vw,20px)}
+.in{max-width:1120px;margin:0 auto}
+.dark{color:#fff}.dark :focus-visible,.dark:focus-visible{outline-color:#fff}
+
+nav{position:sticky;top:0;z-index:5;background:var(--sky1)}
+nav .in{display:flex;align-items:center;gap:8px 24px;height:64px;padding:0 max(5vw,20px);max-width:none}
+nav a{color:var(--ink);text-decoration:none;font-weight:600}
+nav .logo{display:flex;align-items:center;gap:10px;font:900 21px Fraunces,Georgia,serif;margin-right:auto;white-space:nowrap}
+nav .logo img{width:36px;height:36px;border-radius:9px}
+nav .sec{display:none;padding:10px 0}
+nav .get{border-radius:99px;padding:10px 18px;white-space:nowrap}
+
+#mb{display:grid;place-content:center;gap:5px;width:44px;height:44px;margin-right:-10px;padding:0;border:0;background:none;color:var(--ink);border-radius:12px}
+#mb i{width:24px;height:2.5px;border-radius:2px;background:currentColor;transition:transform .32s cubic-bezier(.3,.7,.2,1),opacity .2s}
+#mb[aria-expanded=true] i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+#mb[aria-expanded=true] i:nth-child(2){opacity:0}
+#mb[aria-expanded=true] i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+#menu{position:absolute;top:calc(100% + 8px);right:max(5vw,20px);width:min(300px,calc(100vw - 40px));margin:0;padding:8px 22px;list-style:none;border-radius:26px;background:light-dark(#ffffffc7,#0d1830c7);border:1px solid light-dark(#ffffffd9,#ffffff38);box-shadow:inset 0 1px light-dark(#fff,#ffffff40),0 2px 6px #04122f1f,0 30px 60px -18px #04122f99;-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5);max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow-y:auto}
+#menu a{display:block;padding:14px 0;font-size:18px}
+#menu li+li{border-top:1px solid light-dark(#0b1a3a1f,#ffffff24)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#menu{background:var(--bg)}}
+@media(prefers-reduced-transparency:reduce){#menu{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+@media(max-width:999px){nav .in{gap:8px}nav .get{padding:9px 15px;font-size:16px}nav .logo{font-size:19px;gap:8px}}
+@media(max-width:400px){nav .logo{font-size:17px}}
+.view{position:absolute;inset:300px 0 auto;height:620px;overflow:hidden;-webkit-mask:linear-gradient(#0000,#000 20%,#000 78%,#0000);mask:linear-gradient(#0000,#000 20%,#000 78%,#0000)}
+.view i{position:absolute;inset:-40px 0;background:var(--view) 50% 50%/cover;will-change:transform}
+.store,nav .get{background:light-dark(#0b2a6b,#fff);color:light-dark(#fff,#0b2a6b)}
+.store:hover,nav .get:hover{background:light-dark(#123a8f,#d5e3fb)}
+footer{background:var(--lake);color:#fff;padding:8px max(5vw,20px) 40px;font-size:15px}
+footer a{color:#fff;display:inline-block;padding:8px 0}
+.links{display:flex;flex-wrap:wrap;gap:0 26px;font-size:16px;margin-bottom:16px}
+footer p{max-width:60em;margin-top:10px}
+@media(min-width:1000px){nav .sec{display:block;white-space:nowrap}#mb,#menu{display:none}}
+/* Motion. A closed menu stays laid out but invisible, so it can fade both ways; visibility keeps it out of reach. */
+@keyframes rise{from{opacity:0;transform:translateY(var(--y,24px))}}
+@media(max-width:999px){
+#menu{transform-origin:calc(100% - 14px) 0;transition:opacity .24s,transform .36s cubic-bezier(.2,.9,.3,1.08),visibility 0s}
+#menu li{transition:opacity .3s,transform .4s cubic-bezier(.2,.7,.2,1);transition-delay:calc(40ms + var(--i,0)*35ms)}
+#menu li:nth-child(2){--i:1}#menu li:nth-child(3){--i:2}#menu li:nth-child(4){--i:3}#menu li:nth-child(5){--i:4}#menu li:nth-child(6){--i:5}
+#menu[hidden]{display:block;visibility:hidden;pointer-events:none;opacity:0;transform:translateY(-10px) scale(.92);transition:opacity .18s,transform .22s ease-in,visibility 0s .22s}
+#menu[hidden] li{opacity:0;transform:translateY(-10px);transition:opacity 0s .22s,transform 0s .22s}
+}
+.back,article{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+article{--y:40px;animation-delay:.08s}
+.wait{opacity:0}
+@media print{.wait{opacity:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#mb i,#menu,#menu[hidden],#menu li,#menu[hidden] li{transition:none}.back,article{animation:none}}
+main{position:relative;overflow:hidden;background:linear-gradient(var(--sky1) 50%,var(--lake) 50%);padding:16px max(5vw,20px) clamp(110px,14vw,170px)}
+main .view{inset:0;height:auto;-webkit-mask:linear-gradient(#0000,#000 16%,#000 82%,#0000);mask:linear-gradient(#0000,#000 16%,#000 82%,#0000)}
+main .view i{inset:-40px -24px;filter:blur(5px);will-change:auto}
+.back{position:relative;display:block;width:max-content;max-width:100%;margin:0 auto 14px;padding:10px 0;color:var(--ink);font-weight:600;text-decoration:none}
+.back:hover{text-decoration:underline}
+/* Glass: see-through enough to feel the landscape, solid enough to read on */
+article{position:relative;max-width:600px;margin:0 auto;border-radius:36px;padding:clamp(28px,6vw,52px);background:light-dark(#ffffffb8,#0d1830a8);border:1px solid light-dark(#ffffffd9,#ffffff38);box-shadow:inset 0 1px light-dark(#fff,#ffffff40),0 2px 6px #04122f1f,0 36px 70px -24px #04122f8c;-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){article{background:var(--bg)}}
+@media(prefers-reduced-transparency:reduce){article{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
+article section{margin-top:30px;padding-top:28px;border-top:1px solid light-dark(#0b1a3a1f,#ffffff24)}
+article h2{font-size:clamp(24px,4.6vw,30px)}
+.who{display:flex;align-items:center;gap:18px}
+.face{flex:none;width:92px;height:92px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px light-dark(#fff,#ffffff40),0 8px 18px -6px #04122f80}
+article h1{font-size:clamp(31px,6vw,44px)}
+article p{font-size:18px;line-height:1.6;margin-top:14px}
+article .sign{font:400 clamp(50px,13.5vw,74px)/1.1 "Mrs Saint Delafield","Snell Roundhand",cursive;color:light-dark(#0b2a6b,#dbe7ff);margin-top:8px;padding-left:8px;white-space:nowrap;transform:rotate(-3deg);transform-origin:0 100%}
+article .note h2{font-size:21px}
+article .note p{font-size:16px;color:light-dark(#3c4a66,#c0cbe0)}
+article .role{margin-top:4px;font-size:16px;color:light-dark(#3c4a66,#c0cbe0)}
+.dl{display:block;margin-top:30px;padding:15px 22px;border-radius:18px;text-align:center;text-decoration:none;color:#fff;font-weight:600;font-size:19px;line-height:1.3;background:linear-gradient(#1f6fe5,#0a55c4);box-shadow:inset 0 1px #ffffff59,0 14px 26px -10px #0a55c4b3}
+.dl small{display:block;font-weight:400;font-size:14px}
+.dl:hover{background:linear-gradient(#1a63d0,#084aad)}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="in">
+<a class="logo" href="./"><img src="icon.webp" alt="" width="36" height="36">Parlons TEF</a>
+<a class="sec" href="./#words">Words</a><a class="sec" href="./#tef">TEF practice</a><a class="sec" href="./#cats">Study cats</a><a class="sec" href="./#app">The app</a><a class="sec" href="./#questions">Questions</a><a class="sec" href="about" aria-current="page">About</a>
+<a class="get" href="https://apps.apple.com/app/parlons-tef-french-for-canada/id6852213063">Get the app</a>
+<button id="mb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i><i></i></button>
+</div>
+<ul id="menu" hidden>
+<li><a href="./#tef">TEF practice</a></li><li><a href="./#cats">Study cats</a></li><li><a href="./#app">Look inside the app</a></li><li><a href="./#questions">Questions</a></li><li><a href="about" aria-current="page">About Parlons TEF</a></li><li><a href="support">Help</a></li>
+</ul></nav>
+<main><div class="view" aria-hidden="true"><i></i></div>
+<a class="back" href="./">‹ Back to the front page</a>
+<article>
+<h1>About Parlons TEF</h1>
+<section><h2>Our story</h2>
+<p>It can be challenging to prepare for TEF Canada without a clear roadmap. Parlons TEF was created to make French learning more accessible, structured and enjoyable.</p></section>
+<section><h2>Our mission</h2>
+<p>Our mission is simple: to help learners build confidence in French, one day at a time.</p></section>
+<section><div class="who"><img class="face" src="founder.webp" width="320" height="320" alt="Jaspreet Singh"><h2>Meet the Founder</h2></div>
+<p><span lang="fr">Bonjour!</span> I’m Jaspreet Singh, the founder of Parlons TEF, based in Belleville, Canada. I’m a French learner myself, with a background in financial technology.</p>
+<p lang="fr">Merci,</p>
+<p class="sign">Jaspreet Singh</p>
+<p class="role">Founder, Parlons TEF</p></section>
+<section class="note"><h2>Independent TEF preparation</h2>
+<p>Parlons TEF is an independent study app. It is not affiliated with, endorsed by or connected to CCI Paris Île-de-France or Le français des affaires, who create and run the TEF exams. TEF and TEF Canada are their trademarks.</p>
+<p>Practice results and NCLC levels in the app are estimates to guide your study, not official scores. Only the real exam gives an official result.</p></section>
+<a class="dl" href="https://apps.apple.com/app/parlons-tef-french-for-canada/id6852213063">Download the app<small>Free for iPhone and iPad</small></a>
+</article></main>
+<footer class="dark"><div class="in">
+<div class="links"><a href="./">Front page</a><a href="support">Help &amp; support</a><a href="privacy">Privacy policy</a><a href="mailto:parlonstef.help@gmail.com">parlonstef.help@gmail.com</a></div>
+<p>App Store and the Apple logo are trademarks of Apple Inc.</p>
+<p>Parlons TEF: French for Canada · Made by the Parlons TEF team</p>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const menu=open=>{$('menu').hidden=!open;$('mb').setAttribute('aria-expanded',open);$('mb').setAttribute('aria-label',open?'Close menu':'Menu')};
+$('mb').onclick=()=>menu($('menu').hidden);
+$('menu').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('menu').hidden){menu(false);$('mb').focus()}});
+document.addEventListener('pointerdown',e=>{if(!$('menu').hidden&&!e.target.closest('nav'))menu(false)});
+// Parts further down rise in as they are reached. Only this script hides them, so without it everything is simply there.
+if(window.IntersectionObserver&&Element.prototype.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+let left=[...document.querySelectorAll('article section,.dl')].filter(e=>e.getBoundingClientRect().top>innerHeight);
+// Everything up to the last part reached is shown, so a jump down the page leaves no gaps behind.
+const reveal=last=>{const now=left.slice(0,last+1);left=left.slice(last+1);let n=0;
+for(const e of now){seen.unobserve(e);e.classList.remove('wait');const b=e.getBoundingClientRect();
+if(b.bottom>0&&b.top<innerHeight)e.animate([{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],{duration:700,delay:Math.min(n++,5)*70,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})}};
+const seen=new IntersectionObserver(es=>reveal(Math.max(...es.map(x=>x.isIntersecting?left.indexOf(x.target):-1))),{rootMargin:'0px 0px -7% 0px'});
+for(const e of left){e.classList.add('wait');seen.observe(e)}
+document.addEventListener('focusin',e=>{const i=left.findIndex(x=>x.contains(e.target));if(i>=0)reveal(i)})}
+}
+</script>
+</body>
+</html>
