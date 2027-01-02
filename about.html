@@ -4,13 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About Parlons TEF</title>
-<link rel="icon" href="/favicon.ico?v=2" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=2">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=2">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
 <meta name="description" content="The story and mission of Parlons TEF, an independent study app for people learning French and preparing for TEF Canada, and its founder, Jaspreet Singh.">
 <meta name="claude:search" content="The About page of the Parlons TEF website: the story, the mission, the founder with a signature, and a note that the app is independent, on a glass card over a softly blurred mountain lake.">
 <link rel="canonical" href="https://parlonstef.com/about">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:title" content="About Parlons TEF">
 <meta property="og:url" content="https://parlonstef.com/about">
 <meta property="og:image" content="https://parlonstef.com/share.png">
@@ -18,9 +16,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Instrument+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@400;600&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#fff,#101623);--ink:light-dark(#0b1a3a,#eef2fa);--muted:light-dark(#4a5873,#a9b4c8);--soft:light-dark(#e4edfd,#1b2436);--line:light-dark(#c9d6ef,#2f3a52);--acc:light-dark(#0050a4,#8db6f7);
---sky1:light-dark(#97d0f1,#0b1c40);--sky2:light-dark(#97d0f1,#0b1c40);--lake:light-dark(#0f4c88,#06142e);--view:url(lake.webp);
---navy:#0b2a6b}
+--bg:light-dark(#fff,#141120);--ink:light-dark(#17122b,#f1eefa);--muted:light-dark(#544d6b,#b5aecb);--soft:light-dark(#efeaff,#211b36);--line:light-dark(#d9d0f2,#383052);--acc:light-dark(#5b34c4,#bca8ff);
+--sky1:light-dark(#cfc6fa,#35257a);--lake:light-dark(#3a2190,#150e36);--view:url(lake.webp);
+--navy:#2f1b78}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--view:url(lake-night.webp)}}
 :root[data-theme=dark]{--view:url(lake-night.webp)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -51,7 +49,7 @@ nav .get{border-radius:99px;padding:10px 18px;white-space:nowrap}
 #mb[aria-expanded=true] i:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
 #mb[aria-expanded=true] i:nth-child(2){opacity:0}
 #mb[aria-expanded=true] i:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
-#menu{position:absolute;top:calc(100% + 8px);right:max(5vw,20px);width:min(300px,calc(100vw - 40px));margin:0;padding:8px 22px;list-style:none;border-radius:26px;background:light-dark(#ffffffc7,#0d1830c7);border:1px solid light-dark(#ffffffd9,#ffffff38);box-shadow:inset 0 1px light-dark(#fff,#ffffff40),0 2px 6px #04122f1f,0 30px 60px -18px #04122f99;-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5);max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow-y:auto}
+#menu{position:absolute;top:calc(100% + 8px);right:max(5vw,20px);width:min(300px,calc(100vw - 40px));margin:0;padding:8px 22px;list-style:none;border-radius:26px;background:light-dark(#ffffffc7,#1d1440c7);border:1px solid light-dark(#ffffffd9,#ffffff38);box-shadow:inset 0 1px light-dark(#fff,#ffffff40),0 2px 6px #04122f1f,0 30px 60px -18px #04122f99;-webkit-backdrop-filter:blur(24px) saturate(1.5);backdrop-filter:blur(24px) saturate(1.5);max-height:calc(100vh - 84px);max-height:calc(100dvh - 84px);overflow-y:auto}
 #menu a{display:block;padding:14px 0;font-size:18px}
 #menu li+li{border-top:1px solid light-dark(#0b1a3a1f,#ffffff24)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#menu{background:var(--bg)}}
@@ -60,8 +58,9 @@ nav .get{border-radius:99px;padding:10px 18px;white-space:nowrap}
 @media(max-width:400px){nav .logo{font-size:17px}}
 .view{position:absolute;inset:300px 0 auto;height:620px;overflow:hidden;-webkit-mask:linear-gradient(#0000,#000 20%,#000 78%,#0000);mask:linear-gradient(#0000,#000 20%,#000 78%,#0000)}
 .view i{position:absolute;inset:-40px 0;background:var(--view) 50% 50%/cover;will-change:transform}
-.store,nav .get{background:light-dark(#0b2a6b,#fff);color:light-dark(#fff,#0b2a6b)}
-.store:hover,nav .get:hover{background:light-dark(#123a8f,#d5e3fb)}
+nav .get{box-shadow:inset 0 1px #ffffff47,0 3px 0 light-dark(#21105c,#b9a8ee)}
+.store,nav .get{background:light-dark(#3b2192,#fff);color:light-dark(#fff,#3b2192)}
+.store:hover,nav .get:hover{background:light-dark(#4d2fb0,#e5dcff)}
 footer{background:var(--lake);color:#fff;padding:8px max(5vw,20px) 40px;font-size:15px}
 footer a{color:#fff;display:inline-block;padding:8px 0}
 .links{display:flex;flex-wrap:wrap;gap:0 26px;font-size:16px;margin-bottom:16px}
@@ -87,7 +86,7 @@ main .view i{inset:-40px -24px;filter:blur(5px);will-change:auto}
 .back{position:relative;display:block;width:max-content;max-width:100%;margin:0 auto 14px;padding:10px 0;color:var(--ink);font-weight:600;text-decoration:none}
 .back:hover{text-decoration:underline}
 /* Glass: see-through enough to feel the landscape, solid enough to read on */
-article{position:relative;max-width:600px;margin:0 auto;border-radius:36px;padding:clamp(28px,6vw,52px);background:light-dark(#ffffffb8,#0d1830a8);border:1px solid light-dark(#ffffffd9,#ffffff38);box-shadow:inset 0 1px light-dark(#fff,#ffffff40),0 2px 6px #04122f1f,0 36px 70px -24px #04122f8c;-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5)}
+article{position:relative;max-width:600px;margin:0 auto;border-radius:36px;padding:clamp(28px,6vw,52px);background:light-dark(#ffffffb8,#1d1440a8);border:1px solid light-dark(#ffffffd9,#ffffff38);box-shadow:inset 0 1px light-dark(#fff,#ffffff40),0 2px 6px #04122f1f,0 36px 70px -24px #04122f8c;-webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5)}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){article{background:var(--bg)}}
 @media(prefers-reduced-transparency:reduce){article{background:var(--bg);-webkit-backdrop-filter:none;backdrop-filter:none}}
 article section{margin-top:30px;padding-top:28px;border-top:1px solid light-dark(#0b1a3a1f,#ffffff24)}
@@ -100,8 +99,9 @@ article .sign{font:400 clamp(50px,13.5vw,74px)/1.1 "Mrs Saint Delafield","Snell 
 article .note h2{font-size:21px}
 article .note p{font-size:16px;color:light-dark(#3c4a66,#c0cbe0)}
 article .role{margin-top:4px;font-size:16px;color:light-dark(#3c4a66,#c0cbe0)}
-.dl{display:block;margin-top:30px;padding:15px 22px;border-radius:18px;text-align:center;text-decoration:none;color:#fff;font-weight:600;font-size:19px;line-height:1.3;background:linear-gradient(#1f6fe5,#0a55c4);box-shadow:inset 0 1px #ffffff59,0 14px 26px -10px #0a55c4b3}
+.dl{display:block;margin-top:30px;padding:15px 22px;border-radius:18px;text-align:center;text-decoration:none;color:#fff;font-weight:600;font-size:19px;line-height:1.3;background:linear-gradient(#1f6fe5,#0a55c4);box-shadow:inset 0 1px #ffffff59,0 5px 0 #063f94,0 20px 28px -12px #0a55c4b3}
 .dl small{display:block;font-weight:400;font-size:14px}
+.dl{transition:transform .12s,box-shadow .12s}.dl:active{translate:0 4px;box-shadow:0 1px 0 #063f94}#mb:active{transform:scale(.93)}nav .get:active{transform:translateY(3px);box-shadow:0 1px 0 #b9a8ee}
 .dl:hover{background:linear-gradient(#1a63d0,#084aad)}
 </style>
 </head>
@@ -146,17 +146,32 @@ $('mb').onclick=()=>menu($('menu').hidden);
 $('menu').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('menu').hidden){menu(false);$('mb').focus()}});
 document.addEventListener('pointerdown',e=>{if(!$('menu').hidden&&!e.target.closest('nav'))menu(false)});
+// Depth on the way down: each listed part leans back while it is far from the middle of the screen and stands straight when you read it.
+// p runs from 1 (coming in at the bottom) through 0 (middle) to -1 (leaving at the top).
+const scene=list=>{if(!window.IntersectionObserver||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const on=new Map();let busy=false;
+const draw=()=>{busy=false;const now=[...on].map(([e,f])=>{const b=e.getBoundingClientRect();return [e,f,(b.top+b.height/2)/innerHeight*2-1,(b.left+b.width/2)/innerWidth*2-1]});
+for(const [e,f,y,x] of now){const c=Math.max(-1,Math.min(1,y));e.style.transform=f(c*Math.abs(c),x,y)}};
+const ask=()=>{if(!busy){busy=true;requestAnimationFrame(draw)}};
+const eye=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?on.set(e.target,e.target.lean):on.delete(e.target);ask()},{rootMargin:'12% 0px'});
+for(const [sel,f] of list)document.querySelectorAll(sel).forEach((e,i)=>{e.lean=(p,x,y)=>f(p,i,x,y);eye.observe(e)});
+addEventListener('scroll',ask,{passive:true,capture:true});addEventListener('resize',ask)};
+scene([['main .view i',(p,i,x,y)=>`translate3d(0,${y*-34}px,0) scale(1.06)`],['.face',p=>`perspective(400px) rotateY(${p*70}deg)`],['.dl',p=>`perspective(900px) rotateX(${-p*40}deg)`]]);
+// The signature is written as it comes into view.
+if(window.IntersectionObserver&&Element.prototype.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const pen=new IntersectionObserver(([e])=>{if(!e.isIntersecting)return;pen.disconnect();
+e.target.animate([{clipPath:'inset(-30% 100% -30% -5%)'},{clipPath:'inset(-30% -5% -30% -5%)'}],{duration:1900,delay:350,easing:'cubic-bezier(.45,.1,.4,1)',fill:'backwards'})},{threshold:.6});pen.observe(document.querySelector('article .sign'))}
 // Parts further down rise in as they are reached. Only this script hides them, so without it everything is simply there.
 if(window.IntersectionObserver&&Element.prototype.animate&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
 let left=[...document.querySelectorAll('article section,.dl')].filter(e=>e.getBoundingClientRect().top>innerHeight);
 // Everything up to the last part reached is shown, so a jump down the page leaves no gaps behind.
 const reveal=last=>{const now=left.slice(0,last+1);left=left.slice(last+1);let n=0;
 for(const e of now){seen.unobserve(e);e.classList.remove('wait');const b=e.getBoundingClientRect();
-if(b.bottom>0&&b.top<innerHeight)e.animate([{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],{duration:700,delay:Math.min(n++,5)*70,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})}};
+if(b.bottom>0&&b.top<innerHeight)e.animate([{offset:0,opacity:0,transform:'perspective(900px) translateY(46px) rotateX(-16deg)'}],{duration:850,delay:Math.min(n++,5)*70,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'})}};
 const seen=new IntersectionObserver(es=>reveal(Math.max(...es.map(x=>x.isIntersecting?left.indexOf(x.target):-1))),{rootMargin:'0px 0px -7% 0px'});
 for(const e of left){e.classList.add('wait');seen.observe(e)}
 document.addEventListener('focusin',e=>{const i=left.findIndex(x=>x.contains(e.target));if(i>=0)reveal(i)})}
 }
 </script>
+<script src="tap.js" defer></script>
 </body>
 </html>
